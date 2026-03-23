@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-layout">
+        <div class="workspace">
+            <aside id="sidebar" class="sidebar hidden">
+                <div class="sidebar-header">
+                    <h3>Session Context</h3>
+                </div>
+                <div id="steps-log" class="steps-log"></div>
+            </aside>
+            <main class="content-stage">
+                <div id="results" class="results-container hidden"></div>
+            </main>
+        </div>
+        
+        <footer class="input-area">
+            <div class="input-wrapper">
+                <span class="prompt">🪐</span>
+                <input type="text" id="command-input" placeholder="Ask Astro..." autofocus spellcheck="false">
+                <div id="loader" class="loader hidden"></div>
+            </div>
+            <div class="footer-hint">
+                <span>Press <kbd>Esc</kbd> to hide context</span>
+            </div>
+        </footer>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+</html>
